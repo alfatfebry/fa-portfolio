@@ -18,6 +18,7 @@
   --color-scene-bottom: #00558C;
   --font-sans: var(--font-dm-sans);
   --font-mono: var(--font-anonymous-pro);
+  --font-rubik: var(--font-rubik)
 }
 
 
@@ -81,4 +82,39 @@ body {
   }
 } */
 
+@theme {
+  --animate-border-top: border-top 2s linear infinite;
+  --animate-border-right: border-right 2s linear -1s infinite;
+  --animate-border-bottom: border-bottom 2s linear infinite;
+  --animate-border-left: border-left 2s linear -1s infinite;
 
+  @keyframes border-top {
+    0% { transform: translateX(100%); }
+    100% { transform: translateX(-100%); }
+  }
+  @keyframes border-right {
+    0% { transform: translateY(100%); }
+    100% { transform: translateY(-100%); }
+  }
+  @keyframes border-bottom {
+    0% { transform: translateX(-100%); }
+    100% { transform: translateX(100%); }
+  }
+  @keyframes border-left {
+    0% { transform: translateY(-100%); }
+    100% { transform: translateY(100%); }
+  }
+}
+
+.marquee-track{
+  animation: scrollText 10s linear infinite;
+}
+
+@keyframes scrollText {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-50%);
+    }
+  }

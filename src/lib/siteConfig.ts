@@ -16,3 +16,4 @@ export const siteConfig = {
     {label:'Email', href: 'mailto:hello@cook.com'}
   ]
 }
+
