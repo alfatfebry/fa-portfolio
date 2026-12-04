@@ -4,8 +4,8 @@ const sequence = [...Items, ...Items];
 
 export default function Marquee() {
   return (
-    <div className='relative overflow-hidden py-10'>
-      <div className='ml-[-5%] w-[110%] -rotate-2 bg-accent py-4 text-scene-top'>
+    <div className='marquee-wrapper relative overflow-hidden py-10 h-72 bottom-20'>
+      <div className='ml-[-5%] w-[110%] rotate-6 bg-accent py-4 text-scene-top relative top-16'>
         <div className='marquee-track flex w-max'>
           {[0, 1].map((copy) => (
             <div

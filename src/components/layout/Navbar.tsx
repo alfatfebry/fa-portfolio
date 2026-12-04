@@ -20,7 +20,7 @@ export default function Navbar() {
 
   return (
     <header
-      className={`sticky top-0 z-0 bg-background/20 backdrop-blur-md border-b border-foreground/20 transition-transform duration-300 ${isHidden ? '-translate-y-full' : 'translate-y-0'}`}
+      className={`fixed w-full left- 0 top-0 z-40 bg-background/20 backdrop-blur-md border-b border-foreground/20 transition-transform duration-300 ${isHidden ? '-translate-y-full' : 'translate-y-0'}`}
     >
       <nav className='mx-auto flex max-w-6xl items-center justify-between px-6 py-4 md:grid md:grid-cols-[1fr_auto_1fr]'>
         <Link href='/' className='text-xl font-bold text-accent'>
