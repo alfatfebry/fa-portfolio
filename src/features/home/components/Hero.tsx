@@ -1,6 +1,4 @@
-import Link from 'next/link';
 import Stars from './Stars';
-import Cloud from './CLoud';
 import Planets from './Planets';
 import TextSwapper from './TextSwapper';
 import Parallax from '@/components/motion/Parallax';
