@@ -1,6 +1,7 @@
 import CountUp from '@/components/motion/CountUp';
 import AboutSection from '@/features/about/components/AboutSection';
 import Hero from '@/features/home/components/Hero';
+import ProjectsSection from '@/features/projects/components/ProjectsSection';
 import ServiceSection from '@/features/services/components/ServiceSection';
 
 export default function Home() {
@@ -9,6 +10,7 @@ export default function Home() {
       <Hero />
       <ServiceSection />
       <AboutSection />
+      <ProjectsSection />
     </main>
   );
 }

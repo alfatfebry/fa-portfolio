@@ -10,7 +10,7 @@ export const projects: Project[] = [
     image: null,
   },
   {
-    id: "1",
+    id: "2",
     slug: 'project-one',
     title: 'project-one',
     category: 'website design',
@@ -18,7 +18,7 @@ export const projects: Project[] = [
     image: null,
   },
   {
-    id: "2",
+    id: "3",
     slug: 'project-two',
     title: 'project-two',
     category: 'website design',
@@ -26,7 +26,7 @@ export const projects: Project[] = [
     image: null,
   },
   {
-    id: "3",
+    id: "4",
     slug: 'project-three',
     title: 'project-three',
     category: 'website design',
@@ -34,7 +34,7 @@ export const projects: Project[] = [
     image: null,
   },
   {
-    id: "4",
+    id: "5",
     slug: 'project-four',
     title: 'project-four',
     category: 'website design',
