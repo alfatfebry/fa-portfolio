@@ -11,6 +11,7 @@ import small04 from '@/assets/images/scrub/small-scrub-04.png';
 import small05 from '@/assets/images/scrub/small-scrub-05.png';
 import small06 from '@/assets/images/scrub/small-scrub-06.png';
 import small07 from '@/assets/images/scrub/small-scrub-07.png';
+import Sway from './Sway';
 
 interface LayerItem {
   // ← baru
@@ -89,23 +90,25 @@ export default function Landscape() {
               className='h-auto w-full'
             />
 
-            {layer.items.map((item) => (
+            {layer.items.map((item, index) => (
               <div
                 key={item.id}
                 className='absolute'
                 style={{
                   left: item.left,
-                  right: item.right, // ← baru
+                  right: item.right,
                   bottom: item.bottom,
                   width: item.width,
                 }}
               >
-                <Image
-                  src={item.src}
-                  alt=''
-                  sizes='20vw'
-                  className='h-auto w-full'
-                />
+                <Sway duration={4 + (index % 3)} delay={index * 0.5}>
+                  <Image
+                    src={item.src}
+                    alt=''
+                    sizes='20vw'
+                    className='h-auto w-full'
+                  />
+                </Sway>
               </div>
             ))}
           </StageParallax>
