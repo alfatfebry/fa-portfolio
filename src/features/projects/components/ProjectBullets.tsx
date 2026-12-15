@@ -44,10 +44,7 @@ export default function ProjectBullets({
   progress,
 }: ProjectBulletsProps) {
   return (
-    <ol
-      aria-hidden='true'
-      className='flex flex-col items-center justify-center gap-3'
-    >
+    <ol aria-hidden='true' className='flex flex-col items-center gap-3'>
       {Array.from({ length: total }, (_, i) => (
         <Bullet key={i} index={i} total={total} progress={progress} />
       ))}

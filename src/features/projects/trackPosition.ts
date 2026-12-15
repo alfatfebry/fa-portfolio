@@ -1,4 +1,4 @@
-export const STEP = 80;
+export const STEP = 70;
 const HOLD_START = 0.3;
 const HOLD_END = 0.8;
 

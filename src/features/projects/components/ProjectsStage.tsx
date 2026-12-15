@@ -6,7 +6,7 @@ import { projects } from '../data';
 import ProjectCard from './ProjectCard';
 import ProjectBullets from './ProjectBullets';
 
-const STEP = 80;
+const STEP = 70;
 const HOLD_START = 0.3;
 const HOLD_END = 0.8;
 
@@ -33,7 +33,7 @@ function Track({ progress }: { progress: MotionValue<number> }) {
   return (
     <motion.div style={{ y }} className='absolute inset-0'>
       {projects.map((project, index) => (
-        <div key={project.id} className='h-[80%]'>
+        <div key={project.id} className='h-[70%]'>
           <div className='h-[95%]'>
             <ProjectCard
               project={project}
@@ -52,10 +52,10 @@ export default function ProjectsStage() {
   if (!progress) return null;
 
   return (
-    <div className='max-w-6xl mx-auto relative flex h-full flex-col px-6 pt-24 pb-6 md:pt-28'>
-      <h2 className='text-3xl font-semibold md:text-5xl'>Latest projects</h2>
+    <div className='max-w-6xl mx-auto relative flex h-full flex-col px-6 pt-14 pb-6 md:pt-36'>
+      {/* <h2 className='text-3xl font-semibold md:text-5xl'>Latest projects</h2> */}
 
-      <div className='mx-auto mt-6 flex w-full max-w-3xl flex-1 gap-4 md:gap-6'>
+      <div className='mx-auto mb-6 flex w-full max-w-3xl flex-1 gap-4 md:gap-6'>
         <div className='relative min-h-0 flex-1 overflow-hidden'>
           <Track progress={progress} />
         </div>
