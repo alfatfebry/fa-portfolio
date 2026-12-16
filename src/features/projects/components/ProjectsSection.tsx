@@ -6,7 +6,7 @@ import OutLineTitle from './OutlineTitle';
 export default function ProjectsSection() {
   return (
     <section className='project-section bg-linear-to-b from-[#02578c] to-[#60735A] text-white'>
-      <ScrollStage height='400vh' className='mx-auto'>
+      <ScrollStage height='1400vh' className='mx-auto'>
         <OutLineTitle />
         <Landscape />
         <ProjectsStage />
