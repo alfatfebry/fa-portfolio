@@ -158,3 +158,48 @@ body {
     transform: translateX(var(--sway));
   }
 }
+
+
+.fish-swim {
+  animation-name: fish-swim-right;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+.fish-swim-left {
+  animation-name: fish-swim-left;
+}
+
+.fish-bob {
+  animation-name: fish-bob;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+}
+
+@keyframes fish-swim-right {
+  from {
+    transform: translateX(-20cqw);
+  }
+  to {
+    transform: translateX(120cqw);
+  }
+}
+
+@keyframes fish-swim-left {
+  from {
+    transform: translateX(120cqw);
+  }
+  to {
+    transform: translateX(-20cqw);
+  }
+}
+
+@keyframes fish-bob {
+  from {
+    transform: translateY(-6px);
+  }
+  to {
+    transform: translateY(6px);
+  }
+}
