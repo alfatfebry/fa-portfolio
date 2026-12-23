@@ -1,0 +1,20 @@
+CREATE TABLE "projects" (
+	"id" serial PRIMARY KEY NOT NULL,
+	"slug" text NOT NULL,
+	"text_en" text NOT NULL,
+	"text_id" text NOT NULL,
+	"category_en" text NOT NULL,
+	"category_id" text NOT NULL,
+	"summary_en" text NOT NULL,
+	"summary_id" text NOT NULL,
+	"content_en" text,
+	"content_id" text,
+	"image" text,
+	"stack" jsonb DEFAULT '[]'::jsonb NOT NULL,
+	"repo_url" text,
+	"live_url" text,
+	"sort_order" integer DEFAULT 0 NOT NULL,
+	"is_published" boolean DEFAULT true NOT NULL,
+	"created_at" timestamp DEFAULT now() NOT NULL,
+	CONSTRAINT "projects_slug_unique" UNIQUE("slug")
+);
