@@ -4,8 +4,8 @@ export const projects = pgTable('projects', {
   id: serial('id').primaryKey(),
   slug: text('slug').notNull().unique(),
 
-  titleEn: text('text_en').notNull(),
-  titleId: text('text_id').notNull(),
+  titleEn: text('title_en').notNull(),
+  titleId: text('title_id').notNull(),
   categoryEn: text('category_en').notNull(),
   categoryId: text('category_id').notNull(),
   summaryEn: text('summary_en').notNull(),
