@@ -3,6 +3,7 @@ import { resolveLocale } from "@/lib/locale";
 import { getProjects } from "@/features/projects/queries";
 
 
+
 export const dynamic = 'force-dynamic';
 
 export async function GET(request: NextRequest){
