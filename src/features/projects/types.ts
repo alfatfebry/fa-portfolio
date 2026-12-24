@@ -1,8 +1,9 @@
 export interface Project {
-  id: string;
+  id: number;
   slug: string;
   title: string;
   category: string;
   summary: string;
   image: string | null;
+  stack: string[];
 }

@@ -4,7 +4,7 @@ import { db } from '@/db';
 import { projects } from '@/db/schema';
 import { pick, type Locale } from '@/lib/locale';
 
-export async function gerProjects(locale:Locale) {
+export async function getProjects(locale:Locale) {
   const rows = await db
   .select()
   .from(projects)
