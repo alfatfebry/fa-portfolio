@@ -15,6 +15,13 @@
       "when": 1798003064541,
       "tag": "0001_aberrant_network",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1798096747988,
+      "tag": "0002_numerous_lady_mastermind",
+      "breakpoints": true
     }
   ]
 }
