@@ -2,9 +2,7 @@ import type { Metadata } from 'next';
 import { DM_Sans, Anonymous_Pro, Rubik_Dirt } from 'next/font/google';
 import './globals.css';
 import StoreProvider from '@/store/StoreProvider';
-import Navbar from '@/components/layout/Navbar';
 import ThemeSync from '@/components/layout/ThemeSync';
-import Footer from '../components/layout/Footer';
 import SmoothScroll from '@/components/layout/SmoothScroll';
 
 const dmsans = DM_Sans({
@@ -39,9 +37,7 @@ export default function RootLayout({ children }: LayoutProps<'/'>) {
         <StoreProvider>
           <ThemeSync />
           <SmoothScroll />
-          <Navbar />
           {children}
-          <Footer />
         </StoreProvider>
       </body>
     </html>
