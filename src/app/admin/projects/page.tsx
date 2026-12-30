@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Button from '@/components/ui/Button';
 import { getAllProjectsForAdmin } from '@/features/projects/admin-queries';
 import { requireAdmin } from '@/lib/session';
+import Link from 'next/link';
 
 export const metadata: Metadata = { title: 'Projects' };
 export const dynamic = 'force-dynamic';
@@ -54,7 +55,12 @@ export default async function AdminProjectsPage() {
                 >
                   <td className='px-4 py-3'>{row.sortOrder}</td>
                   <td className='px-4 py-3'>
-                    <p className='font-semibold'>{row.titleEn}</p>
+                    <Link
+                      href={`/admin/projects/${row.id}`}
+                      className='font-semibold transition-colors hover:text-accent'
+                    >
+                      {row.titleEn}
+                    </Link>
                     <p className='text-foreground/60'>{row.titleId}</p>
                   </td>
                   <td className='px-4 py-4 text-foreground/70'>{row.slug}</td>

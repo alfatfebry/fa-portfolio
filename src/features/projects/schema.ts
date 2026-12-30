@@ -16,6 +16,7 @@ export const projectInputSchema = z.object({
       contentEn: z.string().trim().max(20000).nullable(),
       contentId: z.string().trim().max(20000).nullable(),
       image: z.string().trim().min(1).nullable(),
+      stack: z.array(z.string().trim().min(1).max(40)).max(20),
       repoUrl: optionalUrl,
       liveUrl: optionalUrl,
       sortOrder: z.number().int().min(0).max(9999),
